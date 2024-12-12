@@ -9,22 +9,27 @@ Espera a ser aceptado: Cuando tu solicitud sea aceptada, se creará una carpeta 
 
 ## Paso 2: Clonar el repositorio en tu máquina local
 Obtendremos la URL del repositorio: Ve a la página del repositorio en GitHub y haz clic en el botón verde "Code" para obtener la URL del repositorio.
-Clona el repositorio en tu máquina local utilizando Git. Abre una terminal y escribe el siguiente comando:
+Clona el repositorio en tu máquina local utilizando Git.
+Abre una terminal y escribe el siguiente comando:
+
 bash
 Copiar código
-git clone https://github.com/Carmasa/Proyecto_BookTrack_Carlos.git
+_git clone https://github.com/Carmasa/Proyecto_BookTrack_Carlos.git_
 
 
 ## Paso 3: Cambiar a tu rama personal
-Accede a tu carpeta personal: Dentro del repositorio clonado, dirígete a la carpeta correspondiente a tu nombre de usuario. Debería estar en la ruta
- usuarios/tu_nombre/
+Accede a tu carpeta personal: Dentro del repositorio clonado, dirígete a la carpeta correspondiente a tu nombre de usuario. 
+
+Debería estar en la ruta
+_usuarios/tu_nombre/_
 
 
 
 Cambia a tu rama personal: En vez de trabajar en la rama principal (master/main), debes trabajar en tu propia rama. Para cambiarte a tu rama, usa el siguiente comando:
 bash
 Copiar código
-git checkout nombre_de_tu_rama
+
+_git checkout nombre_de_tu_rama_
 Sustituye nombre_de_tu_rama por tu nombre (usa el nombre de usuario que solicitaste).
 
 ## Paso 4: Modificar el archivo readme.md
@@ -34,27 +39,31 @@ Guarda los cambios: Una vez que hayas terminado de editar el archivo, guarda los
 
 ## Paso 5: Confirmar los cambios y hacer commit
 Verifica los cambios: Para verificar qué archivos has modificado, usa el siguiente comando:
-git status
+_git status_
 
 Agrega los cambios al staging area:
-git add usuarios/tu_nombre/readme.md
+_git add usuarios/tu_nombre/readme.md_
 
 Haz un commit con tus cambios:
 
-git commit -m "Agregados nuevos libros a la lista"
+_git commit -m "Agregados nuevos libros a la lista"_
 
 
 ## Paso 6: Subir los cambios a tu rama
 Sube los cambios a tu rama personal en el repositorio:
 
-git push origin nombre_de_tu_rama
+_git push origin nombre_de_tu_rama_
 Esto subirá tus modificaciones a tu rama personal en GitHub.
 
 ## Paso 7: Crear un Pull Request para fusionar tus cambios con la rama principal
+
 Ve a GitHub: Accede a la página del repositorio en GitHub.
 Crea un Pull Request (PR): En la sección de "Pull requests", haz clic en el botón verde "New pull request".
+
 Selecciona tu rama: Asegúrate de que tu rama personal esté seleccionada en el campo "compare", y que la rama principal (usualmente llamada main o master) esté seleccionada en el campo "base".
+
 Revisa y crea el Pull Request: Escribe un comentario para describir lo que has hecho (por ejemplo, "Añadidos nuevos libros a la lista") y haz clic en "Create pull request".
+
 Espera la revisión: Los administradores del repositorio revisarán tu Pull Request. Si todo está bien, lo fusionarán con la rama principal.
 
 ## Paso 8: ¡Listo!
